@@ -1,0 +1,10 @@
+C:\LNU_3\KPP\lab_6_LU\bin\Debug\lab_6_LU.exe.config
+C:\LNU_3\KPP\lab_6_LU\bin\Debug\lab_6_LU.exe
+C:\LNU_3\KPP\lab_6_LU\bin\Debug\lab_6_LU.pdb
+C:\LNU_3\KPP\lab_6_LU\obj\Debug\lab_6_LU.csproj.AssemblyReference.cache
+C:\LNU_3\KPP\lab_6_LU\obj\Debug\lab_6_LU.Form1.resources
+C:\LNU_3\KPP\lab_6_LU\obj\Debug\lab_6_LU.Properties.Resources.resources
+C:\LNU_3\KPP\lab_6_LU\obj\Debug\lab_6_LU.csproj.GenerateResource.cache
+C:\LNU_3\KPP\lab_6_LU\obj\Debug\lab_6_LU.csproj.CoreCompileInputs.cache
+C:\LNU_3\KPP\lab_6_LU\obj\Debug\lab_6_LU.exe
+C:\LNU_3\KPP\lab_6_LU\obj\Debug\lab_6_LU.pdb
